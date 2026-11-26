@@ -1,0 +1,18 @@
+current directory: /home/runner/work/tgj-calendar-2026/tgj-calendar-2026/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+/opt/hostedtoolcache/Ruby/4.0.10/x64/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/runner/work/tgj-calendar-2026/tgj-calendar-2026/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make -j5 DESTDIR\= sitearchdir\=./.gem.20261126-2235-aoy4tb sitelibdir\=./.gem.20261126-2235-aoy4tb clean
+
+current directory: /home/runner/work/tgj-calendar-2026/tgj-calendar-2026/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make -j5 DESTDIR\= sitearchdir\=./.gem.20261126-2235-aoy4tb sitelibdir\=./.gem.20261126-2235-aoy4tb
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: /home/runner/work/tgj-calendar-2026/tgj-calendar-2026/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make -j5 DESTDIR\= sitearchdir\=./.gem.20261126-2235-aoy4tb sitelibdir\=./.gem.20261126-2235-aoy4tb install
+/usr/bin/install -c -m 0755 websocket_mask.so ./.gem.20261126-2235-aoy4tb
+
+current directory: /home/runner/work/tgj-calendar-2026/tgj-calendar-2026/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20261126-2235-aoy4tb sitelibdir\=./.gem.20261126-2235-aoy4tb clean
