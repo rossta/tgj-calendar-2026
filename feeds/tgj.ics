@@ -3,70 +3,70 @@ VERSION:2.0
 PRODID:-//The Golfer's Journal Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-pga-west-2026-01-23@golfersjournal.com
-DTSTART;VALUE=DATE:20260123
-DTEND;VALUE=DATE:20260126
+DTSTAMP:20270101T043819Z
+UID:tgj-pga-west-2027-01-23@golfersjournal.com
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270126
 DESCRIPTION:Location: La Quinta\, CA\nRegistration: Join the Waitlist\nSour
  ce: https://www.golfersjournal.com/event/pga-west-2027/
 SUMMARY:TGJ: PGA West
 URL;VALUE=URI:https://www.golfersjournal.com/event/pga-west-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-great-dunes-2026-02-01@golfersjournal.com
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260202
+DTSTAMP:20270101T043819Z
+UID:tgj-great-dunes-2027-02-01@golfersjournal.com
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
 DESCRIPTION:Location: Jekyll Island\, GA\nRegistration: Join the Waitlist\n
  Source: https://www.golfersjournal.com/event/great-dunes-2027/
 SUMMARY:TGJ: Great Dunes
 URL;VALUE=URI:https://www.golfersjournal.com/event/great-dunes-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-punta-mita-2026-02-24@golfersjournal.com
-DTSTART;VALUE=DATE:20260224
-DTEND;VALUE=DATE:20260301
+DTSTAMP:20270101T043819Z
+UID:tgj-punta-mita-2027-02-24@golfersjournal.com
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270301
 DESCRIPTION:Location: Nayarit\, Mexico\nRegistration: Join the Waitlist\nSo
  urce: https://www.golfersjournal.com/event/punta-mita-2027/
 SUMMARY:TGJ: Punta Mita
 URL;VALUE=URI:https://www.golfersjournal.com/event/punta-mita-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-lake-merced-2026-03-01@golfersjournal.com
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260302
+DTSTAMP:20270101T043819Z
+UID:tgj-lake-merced-2027-03-01@golfersjournal.com
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 DESCRIPTION:Location: Daly City\, CA\nRegistration: Join the Waitlist\nSour
  ce: https://www.golfersjournal.com/event/lake-merced-2027/
 SUMMARY:TGJ: Lake Merced
 URL;VALUE=URI:https://www.golfersjournal.com/event/lake-merced-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-quixote-club-2026-03-22@golfersjournal.com
-DTSTART;VALUE=DATE:20260322
-DTEND;VALUE=DATE:20260323
+DTSTAMP:20270101T043819Z
+UID:tgj-quixote-club-2027-03-22@golfersjournal.com
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 DESCRIPTION:Location: Sumter\, SC\nRegistration: Join the Waitlist\nSource:
   https://www.golfersjournal.com/event/quixote-club-2027/
 SUMMARY:TGJ: Quixote Club
 URL;VALUE=URI:https://www.golfersjournal.com/event/quixote-club-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-virginia-country-club-2026-04-05@golfersjournal.com
-DTSTART;VALUE=DATE:20260405
-DTEND;VALUE=DATE:20260406
+DTSTAMP:20270101T043819Z
+UID:tgj-virginia-country-club-2027-04-05@golfersjournal.com
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
 DESCRIPTION:Location: Long Beach\, CA\nRegistration: Join the Waitlist\nSou
  rce: https://www.golfersjournal.com/event/virginia-cc-2027/
 SUMMARY:TGJ: Virginia Country Club
 URL;VALUE=URI:https://www.golfersjournal.com/event/virginia-cc-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-the-west-of-ireland-2026-06-01@golfersjournal.com
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260608
+DTSTAMP:20270101T043819Z
+UID:tgj-the-west-of-ireland-2027-06-01@golfersjournal.com
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270608
 DESCRIPTION:Location: Carne\, Enniscrone\, Sligo + more\nRegistration: Join
   the Waitlist\nSource: https://www.golfersjournal.com/event/west-of-irelan
  d-2027/
@@ -74,20 +74,20 @@ SUMMARY:TGJ: The West of Ireland
 URL;VALUE=URI:https://www.golfersjournal.com/event/west-of-ireland-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-bandon-dunes-2026-06-02@golfersjournal.com
-DTSTART;VALUE=DATE:20260602
-DTEND;VALUE=DATE:20260607
+DTSTAMP:20270101T043819Z
+UID:tgj-bandon-dunes-2027-06-02@golfersjournal.com
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270607
 DESCRIPTION:Location: Bandon\, OR\nRegistration: Join the Waitlist\nSource:
   https://www.golfersjournal.com/event/bandon-dunes-2027/
 SUMMARY:TGJ: Bandon Dunes
 URL;VALUE=URI:https://www.golfersjournal.com/event/bandon-dunes-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-machrihanish-2026-06-20@golfersjournal.com
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260628
+DTSTAMP:20270101T043819Z
+UID:tgj-machrihanish-2027-06-20@golfersjournal.com
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270628
 DESCRIPTION:Location: Machrihanish\, Isle of Islay & Edinburgh\nRegistratio
  n: Join the Waitlist\nSource: https://www.golfersjournal.com/event/scotlan
  d-machrihanish-2027/
@@ -96,20 +96,20 @@ URL;VALUE=URI:https://www.golfersjournal.com/event/scotland-machrihanish-20
  27/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-pebble-beach-2026-07-09@golfersjournal.com
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260713
+DTSTAMP:20270101T043819Z
+UID:tgj-pebble-beach-2027-07-09@golfersjournal.com
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270713
 DESCRIPTION:Location: Pebble Beach\, CA\nRegistration: Join the Waitlist\nS
  ource: https://www.golfersjournal.com/event/pebble-beach-2027/
 SUMMARY:TGJ: Pebble Beach
 URL;VALUE=URI:https://www.golfersjournal.com/event/pebble-beach-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-coyne-cup-x-2026-07-11@golfersjournal.com
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260718
+DTSTAMP:20270101T043819Z
+UID:tgj-coyne-cup-x-2027-07-11@golfersjournal.com
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270718
 DESCRIPTION:Location: Richmond & Surrey\, London\, England\nRegistration: J
  oin the Waitlist\nSource: https://www.golfersjournal.com/event/coyne-cup-l
  ondon-2027/
@@ -117,40 +117,40 @@ SUMMARY:TGJ: Coyne Cup X
 URL;VALUE=URI:https://www.golfersjournal.com/event/coyne-cup-london-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-sand-valley-2026-08-15@golfersjournal.com
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260819
+DTSTAMP:20270101T043819Z
+UID:tgj-sand-valley-2027-08-15@golfersjournal.com
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270819
 DESCRIPTION:Location: Nekoosa\, WI\nRegistration: Join the Waitlist\nSource
  : https://www.golfersjournal.com/event/sand-valley-2027/
 SUMMARY:TGJ: Sand Valley
 URL;VALUE=URI:https://www.golfersjournal.com/event/sand-valley-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-royal-dornoch-2026-08-16@golfersjournal.com
-DTSTART;VALUE=DATE:20260816
-DTEND;VALUE=DATE:20260823
+DTSTAMP:20270101T043819Z
+UID:tgj-royal-dornoch-2027-08-16@golfersjournal.com
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270823
 DESCRIPTION:Location: Highlands\, Scotland\nRegistration: Join the Waitlist
  \nSource: https://www.golfersjournal.com/event/dornoch-2027/
 SUMMARY:TGJ: Royal Dornoch
 URL;VALUE=URI:https://www.golfersjournal.com/event/dornoch-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-troon-2026-08-16@golfersjournal.com
-DTSTART;VALUE=DATE:20260816
-DTEND;VALUE=DATE:20260823
+DTSTAMP:20270101T043819Z
+UID:tgj-troon-2027-08-16@golfersjournal.com
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270823
 DESCRIPTION:Location: Troon\, Scotland\nRegistration: Join the Waitlist\nSo
  urce: https://www.golfersjournal.com/event/scotland-troon-2027/
 SUMMARY:TGJ: Troon
 URL;VALUE=URI:https://www.golfersjournal.com/event/scotland-troon-2027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T225653Z
-UID:tgj-canadian-rockies-2026-09-05@golfersjournal.com
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260911
+DTSTAMP:20270101T043819Z
+UID:tgj-canadian-rockies-2027-09-05@golfersjournal.com
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270911
 DESCRIPTION:Location: Revelstoke & Banff\, CAN\nRegistration: Join the Wait
  list\nSource: https://www.golfersjournal.com/event/canadian-rockies-2027/
 SUMMARY:TGJ: Canadian Rockies
